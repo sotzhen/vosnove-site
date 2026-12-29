@@ -8,6 +8,8 @@
 | Файл | Страница |
 |---|---|
 | `index.html` | главная |
-| `meropriyatiya.html` | мероприятия школы |
+| `meropriyatiya.html` | мероприятия центра |
 | `yuridicheskiy-biznes-praktikum-desnogorsk.html` | юридический бизнес-практикум в Десногорске, 29 января 2027 |
 | `calculator.html` | калькулятор вложений |
+| `usloviya-uchastiya.html` | условия участия, оплаты и возврата денежных средств |
+| `sobytiya.html` | материалы о прошедших событиях |

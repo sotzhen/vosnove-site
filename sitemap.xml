@@ -16,4 +16,12 @@
     <loc>https://vosnove.pro/calculator.html</loc>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://vosnove.pro/usloviya-uchastiya.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vosnove.pro/sobytiya.html</loc>
+    <priority>0.5</priority>
+  </url>
 </urlset>

@@ -53,7 +53,7 @@ button,input,select{font:inherit; color:inherit}
 .wrap{max-width:1180px; margin:0 auto; padding:0 16px}
 
 /* ---------- header ---------- */
-header{border-bottom:1px solid var(--line); background:var(--surface)}
+.calculator-intro{border-bottom:1px solid var(--line); background:var(--surface)}
 .head{display:flex; flex-wrap:wrap; gap:18px; align-items:flex-end; justify-content:space-between; padding:30px 0 24px}
 .eyebrow{
   font-family:var(--mono); font-size:11px; font-weight:500; letter-spacing:.16em;
@@ -177,8 +177,8 @@ h1{font-size:clamp(25px,4.4vw,38px); line-height:1.12; letter-spacing:-.02em; ma
 .reset:hover{border-color:var(--accent); color:var(--accent)}
 
 /* ---------- sources ---------- */
-footer{border-top:1px solid var(--line); background:var(--surface); padding:26px 0 40px; margin-top:8px}
-footer h3{font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2); font-weight:700; font-family:var(--display)}
+.calculator-sources{border-top:1px solid var(--line); background:var(--surface); padding:26px 0 40px; margin-top:8px}
+.calculator-sources h3{font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2); font-weight:700; font-family:var(--display)}
 .srcs{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:7px; font-size:13px; color:var(--ink-2); max-width:86ch}
 .srcs a{color:var(--accent)}
 .disc{font-size:12.5px; color:var(--ink-3); margin-top:16px; max-width:86ch; line-height:1.5}
@@ -199,10 +199,22 @@ footer h3{font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:
   .cols{grid-template-columns:1fr}
 }
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/site-chrome.css">
 </head>
 <body>
+<header class="v6-h"><div class="v6-w v6-h__in">
+<a class="v6-logo" href="index.html"><b>В ОСНОВЕ</b><i aria-hidden="true">/</i><span>Центр профессионального развития</span></a>
+<nav class="v6-nav" aria-label="Основное меню"><a hidden href="index.html#programme">Программа</a>
+<a hidden href="index.html#price">Стоимость</a>
+<a hidden href="index.html#teacher">Преподаватель</a>
+<a href="meropriyatiya.html">Мероприятия</a>
+<a href="sobytiya.html">События</a>
+<a hidden href="index.html#faq">Вопросы</a></nav>
+<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p v6-btn--sm" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</div></header>
 
-<header>
+<header class="calculator-intro">
   <div class="wrap">
     <div class="head">
       <div>
@@ -230,7 +242,7 @@ footer h3{font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:
     </button>
     <button class="tier" type="button" data-tier="2" aria-pressed="false">
       <div class="tn">Комфортный</div>
-      <div class="td">Полноценный кабинет: мебель, свет, запас расходников.</div>
+      <div class="td">Полноценный кабинет: мебель, свет, запас расходников</div>
       <div class="tr">ориентир 90 000–120 000 ₽</div>
     </button>
   </div>
@@ -286,7 +298,7 @@ footer h3{font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:
   </div>
 </div>
 
-<footer>
+<footer class="calculator-sources">
   <div class="wrap">
     <h3>Откуда цифры</h3>
     <ul class="srcs">
@@ -566,5 +578,38 @@ build();
 if(!load()) seed();
 setTier(tier, false);
 </script>
+<footer class="v6-foot"><div class="v6-w">
+<div class="v6-foot__grid">
+<div>
+<div class="v6-foot__logo"><b>В основе</b><i aria-hidden="true"></i><span>Центр профессионального развития</span></div>
+<p hidden>Онлайн-школа ногтевого сервиса. Учим профессии аппаратного маникюра с нуля: шесть недель,
+проверка каждой работы куратором, свидетельство с занесением в ФИС ФРДО.</p>
+<p hidden style="color:rgba(255,255,255,.5)">Онлайн, из любого города России и СНГ</p>
+</div>
+<div hidden><h4>Обучение</h4><ul>
+<li hidden><a hidden href="index.html#programme">Программа курса</a></li>
+<li hidden><a hidden href="index.html#price">Стоимость и рассрочка</a></li>
+<li><a href="index.html#why">Онлайн или офлайн</a></li>
+<li><a href="index.html#how">Как проходит</a></li>
+<li><a href="calculator.html">Калькулятор вложений</a></li>
+</ul></div>
+<div><h4>Развитие</h4><ul>
+<li hidden><a hidden href="index.html#teacher">Преподаватель</a></li>
+<li hidden><a hidden href="index.html#faq">Вопросы</a></li>
+<li><a href="meropriyatiya.html">Мероприятия</a></li>
+<li><a href="sobytiya.html">События</a></li>
+</ul></div>
+<div><h4>Связаться</h4><ul>
+<li><a href="tel:+79605823272">+7 (960) 582-32-72</a></li>
+<li><a href="mailto:sotzhen@yandex.ru">sotzhen@yandex.ru</a></li>
+<li><a href="https://vk.me/vosnove_pro" target="_blank" rel="noopener"><span class="v6-foot__vk" aria-hidden="true">VK</span> Написать во ВКонтакте</a></li>
+<li><a class="v6-foot__terms" href="usloviya-uchastiya.html">Условия участия, оплаты и возврата денежных средств</a></li>
+</ul></div>
+</div>
+<div class="v6-foot__bot">
+<span>© 2027 «В ОСНОВЕ»</span>
+<span>ИП Сотникова Евгения Сергеевна, ИНН: 672403140407, ОГРНИП: 326670000046229, зарегистрирована 25.09.2026 в управлении Федеральной налоговой службы по Смоленской области</span>
+</div>
+</div></footer>
 </body>
 </html>
