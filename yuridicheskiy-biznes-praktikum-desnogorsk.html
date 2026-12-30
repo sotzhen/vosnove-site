@@ -37,7 +37,8 @@
   #experts .v6-exp li::before{height:1px}
   @media(max-width:900px){
     .praktikum-facts{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:8px}
-    .praktikum-facts>div:nth-child(4){grid-column:span 2;border-left:0;padding-left:0}
+    .praktikum-facts>.praktikum-facts__location{grid-column:span 2}
+    .praktikum-facts>.is-price{border-left:0;padding-left:0}
   }
   @media(max-width:620px){
     body{--praktikum-section-space:24px}
@@ -90,11 +91,11 @@
 </div></header>
 <div class="praktikum-subheader">
 <div class="v6-w v6-facts praktikum-facts">
-<div><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>3 часа</b><span>практики</span></div></div>
-<div><svg aria-hidden="true"><use href="#i-users"></use></svg><div><b>Очный формат</b></div></div>
-<div class="is-price"><svg aria-hidden="true"><use href="#i-receipt"></use></svg><div><b>1 500 ₽</b></div></div>
-<div class="praktikum-facts__location"><svg aria-hidden="true"><use href="#i-pin"></use></svg><div><b>Десногорск,</b> <span>конференц-зал центральной городской библиотеки</span></div></div>
 <div><svg aria-hidden="true"><use href="#i-calendar"></use></svg><div><b>29 января 2027</b><span>11:00-14:00</span></div></div>
+<div class="praktikum-facts__location"><svg aria-hidden="true"><use href="#i-pin"></use></svg><div><b>Десногорск,</b> <span>конференц-зал центральной городской библиотеки</span></div></div>
+<div class="is-price"><svg aria-hidden="true"><use href="#i-receipt"></use></svg><div><b>1 500 ₽</b></div></div>
+<div><svg aria-hidden="true"><use href="#i-users"></use></svg><div><b>Очный формат</b></div></div>
+<div><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>3 часа</b><span>практики</span></div></div>
 </div>
 </div>
 
