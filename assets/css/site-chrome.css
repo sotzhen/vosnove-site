@@ -100,9 +100,9 @@
   .menu-sparkles{display:block;position:absolute;inset:0;color:#7a747e}
   .menu-sparkles span{position:absolute;opacity:0;font:10px/1 system-ui,sans-serif;
     animation:menu-sparkle 4s ease-in-out 2}
-  .menu-sparkles span:nth-child(1){left:0;top:-9px;animation-delay:2s}
-  .menu-sparkles span:nth-child(2){left:48%;bottom:-9px;animation-delay:2.7s}
-  .menu-sparkles span:nth-child(3){right:-7px;top:-5px;animation-delay:3.4s}
+  .menu-sparkles span:nth-child(1){left:0;top:-9px;animation-delay:.2s}
+  .menu-sparkles span:nth-child(2){left:48%;bottom:-9px;animation-delay:.9s}
+  .menu-sparkles span:nth-child(3){right:-7px;top:-5px;animation-delay:1.6s}
 }
 @keyframes menu-sparkle{
   0%,45%,100%{opacity:0;transform:scale(.75)}
