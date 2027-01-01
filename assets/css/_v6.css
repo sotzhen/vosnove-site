@@ -607,7 +607,8 @@ h2{font-size:44px;line-height:1.2}
 .site-trail a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
 .site-trail a:hover,.site-trail a:focus-visible,.site-trail [aria-current]{color:var(--burg)}
 .site-trail [aria-current]{font-weight:700}
-.site-trail.v6-w{padding-block:12px}
-.v6-hero--events:has(.site-trail),.center-article .center-intro:has(.site-trail){padding-top:16px}
-.v6-hero .site-trail{margin-bottom:10px}
+.site-trail.v6-w{padding-block:20px}
+.site-trail+.beauty-report,.site-trail+.beauty-report h1{margin-top:0}
+.v6-hero--events:has(.site-trail),.center-article .center-intro:has(.site-trail){padding-top:20px}
+.v6-hero .site-trail{margin-bottom:20px}
 .center-article .center-intro .site-trail{margin-bottom:22px}

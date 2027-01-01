@@ -18,6 +18,8 @@
 .v6-logo{display:flex;align-items:center;gap:13px;text-decoration:none}
 .v6-h .v6-logo b{flex:none;white-space:nowrap;font-size:var(--logo-size);font-weight:800;
   letter-spacing:.01em;text-transform:uppercase}
+.v6-h .v6-logo b{position:relative}
+.v6-h .v6-logo__hat{position:absolute;top:-.72em;left:-.38em;width:1.55em;height:auto;transform:rotate(-9deg);pointer-events:none}
 .v6-h .v6-logo__mark{flex:none;width:calc(var(--logo-size) * 1.18);height:auto}
 .v6-h .v6-logo i{display:block;width:auto;height:auto;background:none;transform:none;font-size:30px;font-weight:600;font-style:normal;line-height:1}
 .v6-h .v6-logo span{display:block;font-size:12.5px;line-height:1.25;color:var(--ink-2);max-width:14em}
