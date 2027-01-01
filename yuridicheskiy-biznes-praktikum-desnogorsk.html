@@ -16,7 +16,24 @@
 <link rel="stylesheet" href="assets/css/site-chrome.css">
 <style>
   body{--praktikum-section-space:36px}
+  @media(min-width:621px){
+    body{padding-bottom:86px}
+    .v6-bar{display:flex;padding-inline:max(22px,calc((100% - 1116px) / 2))}
+  }
   .v6-hero{padding-bottom:var(--praktikum-section-space)}
+  .v6-hero h1{font-size:52.2px}
+  .v6-hero .v6-lede{font-size:18px}
+  .v6-hero .v6-lede+.v6-lede{margin-top:10px}
+  #who h2{font-size:40px}
+  @media(max-width:1080px){
+    #who h2{font-size:min(32px,6.4vw);white-space:nowrap}
+    #who h2 br{display:none}
+  }
+  @media(max-width:1080px){
+    .v6-hero h1{font-size:41.4px}
+    .v6-hero .v6-lede{max-width:none}
+  }
+  @media(max-width:620px){.v6-hero h1{font-size:32.4px}}
   .v6-s{padding-block:var(--praktikum-section-space)}
   .v6-foot{margin-top:var(--praktikum-section-space)}
   .v6-end .v6-end__date{color:#fff}
@@ -24,13 +41,6 @@
   .v6-hero .v6-cta{align-items:center;margin-top:24px}
   .praktikum-cta__note{display:flex;align-items:flex-start;gap:6px;flex:1 1 100px;margin:0}
   .praktikum-cta__note svg{width:16px;height:16px;margin-top:3px;color:var(--burg)}
-  .praktikum-cta{align-items:center;margin-top:18px}
-  .praktikum-deadline{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
-  .praktikum-deadline .v6-btn svg{width:18px;height:18px;margin:0;color:inherit}
-  @media(max-width:620px){
-    .praktikum-deadline{grid-template-columns:auto minmax(0,1fr);row-gap:12px}
-    .praktikum-deadline .v6-btn{grid-column:2;justify-self:end;width:auto;padding:12px 14px;font-size:14px}
-  }
   .praktikum-subheader{background:var(--yellow)}
   .praktikum-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
     max-width:none;margin:0;padding-block:12px}
@@ -54,8 +64,7 @@
   }
   @media(max-width:620px){
     body{--praktikum-section-space:24px}
-    .v6-hero .v6-cta .v6-btn,.praktikum-cta .v6-btn{width:auto;padding:12px 14px;font-size:14px}
-    .praktikum-cta>.praktikum-cta__note{flex-basis:100%;font-size:clamp(12px,3.4vw,14px)}
+    .v6-hero .v6-cta .v6-btn{width:auto;padding:12px 14px;font-size:14px}
     .praktikum-facts{padding-block:8px}
     .praktikum-facts>div{border-top:0;border-left:1px solid var(--line);gap:4px;padding:0 6px}
     .praktikum-facts>div:first-child{border-left:0}
@@ -115,7 +124,8 @@
 <section class="v6-hero" id="top"><div class="v6-w v6-hero__in">
 <div>
 <h1><span class="mk">Юридический</span><br>бизнес-практикум</h1>
-<p class="v6-lede">Насколько юридически защищён ваш бизнес? На очном практикуме вы сможете вместе с юристами оценить, какие требования закона уже выполняете, а какие правовые и налоговые риски остаются без внимания. Задайте вопросы по своему делу и наметьте план действий: что проверить и с чего начать.</p>
+<p class="v6-lede">Насколько юридически защищён ваш бизнес?</p>
+<p class="v6-lede">На очном практикуме вы сможете вместе с юристами оценить, какие требования закона уже выполняете, а какие правовые и налоговые риски остаются без внимания. Задайте вопросы по своему делу и наметьте план действий: что проверить и с чего начать.</p>
 
 <div class="v6-cta">
 <a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
@@ -151,17 +161,13 @@
 <div><svg aria-hidden="true"><use href="#i-badge"></use></svg><b>План действий</b><p>Что проверить, что исправить и что добавить в своей работе. С чего начать и каким задачам уделить внимание в первую очередь.</p></div>
 </div>
 </div>
-<div class="v6-cta praktikum-cta">
-<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-<p class="v6-note praktikum-cta__note"><svg aria-hidden="true"><use href="#i-clock"></use></svg>Запись до 23 января, количество мест ограничено</p>
-</div>
 </div></section>
 
 <section class="v6-s" id="who"><div class="v6-w">
 <div class="v6-who">
 <div>
 <p class="v6-eyebrow v6-eyebrow--burg">Для кого</p>
-<h2><span class="mk">Кому подойдёт</span><br>практикум</h2>
+<h2><span class="mk">Кому подойдёт</span><br> практикум</h2>
 </div>
 <div class="v6-who__rows">
 <div>
@@ -205,9 +211,8 @@
 <p>На основе анкет подбираются актуальные кейсы для разбора на практикуме и включения в рабочую тетрадь.</p></div>
 </div>
 </div>
-<div class="v6-note-bar praktikum-deadline"><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>Поэтому записаться можно только до 23 января</b>
+<div class="v6-note-bar"><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>Поэтому записаться можно только до 23 января</b>
 <p>Чтобы юристы успели подготовить материалы под группу</p></div>
-<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
 </div>
 </div></section>
 
@@ -346,10 +351,6 @@
 <div class="v6-cta">
 <a href="https://vk.ru/app6819359_-228632547" class="v6-btn praktikum-vk" target="_blank" rel="noopener">Мероприятие ВКонтакте</a>
 </div>
-</div>
-<div class="v6-cta praktikum-cta">
-<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-<p class="v6-note praktikum-cta__note"><svg aria-hidden="true"><use href="#i-clock"></use></svg>Запись до 23 января, количество мест ограничено</p>
 </div>
 </div></section>
 
