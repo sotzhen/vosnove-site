@@ -26,6 +26,7 @@
   --r:18px;
   --r-lg:30px;
   --maxw:1180px;
+  --page-title-size:clamp(19px,calc((100vw - 44px) * .041),41.4px);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -612,3 +613,6 @@ h2{font-size:44px;line-height:1.2}
 .v6-hero--events:has(.site-trail),.center-article .center-intro:has(.site-trail){padding-top:20px}
 .v6-hero .site-trail{margin-bottom:20px}
 .center-article .center-intro .site-trail{margin-bottom:22px}
+
+.v6-hero h1,.terms-content h1,.center-article h2:not(.v6-lede){font-size:var(--page-title-size)}
+.v6-hero--slim.v6-hero--events h1{font-size:min(var(--page-title-size),clamp(17px,calc((100vw - 44px) * .055),54px))}
