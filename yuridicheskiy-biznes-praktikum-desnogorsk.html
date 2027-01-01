@@ -21,7 +21,7 @@
     .v6-bar{display:flex;padding-inline:max(22px,calc((100% - 1116px) / 2))}
   }
   .v6-hero{padding-bottom:var(--praktikum-section-space)}
-  .v6-hero h1{font-size:52.2px}
+  .v6-hero h1{font-size:clamp(19px,calc((100vw - 44px) * .041),41.4px)}
   .v6-hero .v6-lede{font-size:18px}
   .praktikum-intro__question{margin-bottom:10px}
   .praktikum-intro__question strong{font-weight:800;color:var(--ink)}
@@ -34,7 +34,6 @@
     #who h2 br{display:none}
   }
   @media(max-width:1080px){
-    .v6-hero h1{font-size:clamp(19px,calc((100vw - 44px) * .041),41.4px)}
     .v6-hero h1 br{display:none}
     .v6-hero .v6-lede{max-width:none}
   }
