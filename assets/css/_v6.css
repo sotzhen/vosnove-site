@@ -156,7 +156,7 @@ h2{font-size:44px;line-height:1.2}
 .v6-who__rows>div:first-child{border-top:0;padding-top:0}
 .v6-who__ic{width:40px;height:40px;color:var(--burg)}
 .v6-who__ic svg{width:40px;height:40px}
-.v6-who p{margin:0;font-size:17px;line-height:1.5;color:var(--ink-2)}
+.v6-who p:where(:not(.v6-eyebrow)){margin:0;font-size:17px;line-height:1.5;color:var(--ink-2)}
 .v6-who p b{color:var(--ink);font-weight:800}
 .v6-who__get{padding-left:24px;border-left:2px solid var(--burg)}
 .v6-who__get span{display:block;font:800 10.5px/1 'Manrope',sans-serif;letter-spacing:.17em;
@@ -474,6 +474,7 @@ h2{font-size:44px;line-height:1.2}
 .v6-hero--slim::before{width:100%;height:100%;clip-path:polygon(0 0,100% 0,100% 72%,0 100%)}
 .v6-hero--slim h1{font-size:54px;margin:0 0 20px;line-height:1.2;max-width:15em}
 .v6-hero--slim .v6-lede{font-size:19px;max-width:38em}
+.v6-hero--slim.v6-hero--events h1{max-width:none;font-size:clamp(17px,calc((100vw - 44px) * .055),54px)}
 .v6-hero--events .v6-lede{max-width:none}
 .v6-nav a.is-on{color:var(--burg)}
 
@@ -548,7 +549,7 @@ h2{font-size:44px;line-height:1.2}
 .center-article .v6-w{max-width:none;padding-inline:var(--center-inset)}
 .center-article .center-directions-section>.v6-w{padding-inline:0}
 .center-article .center-directions{display:block;padding:24px var(--center-inset)}
-.center-article .v6-s{padding-block:36px}
+.center-article .v6-s{padding-block:18px}
 .center-article .center-founder .center-portrait{margin-inline:0}
 @media(max-width:1080px){
   .center-article{width:calc(100% - 44px)}
@@ -557,7 +558,13 @@ h2{font-size:44px;line-height:1.2}
 .center-article .center-portrait .v6-shot__im{position:absolute;inset:0}
 .center-article .center-portrait img{object-position:center;aspect-ratio:auto}
 .center-article h2{margin-bottom:16px}
-.center-article .center-intro h2.v6-lede{font-size:clamp(18px,2.1vw,24px);font-weight:700}
+.center-article .center-intro{padding-bottom:14px}
+.center-article .center-intro::before{width:64%}
+@media(max-width:1080px){
+  .center-article .center-intro::before{width:100%;height:68%}
+}
+.center-article .center-intro h1{margin-bottom:6px}
+.center-article .center-intro h2.v6-lede{font-size:clamp(18px,2.1vw,24px);font-weight:700;margin-bottom:36px}
 .center-article .center-intro p{margin-bottom:0}
 .center-article #founder h3{margin-bottom:8px;font-size:24px}
 .center-article #founder .role{font-weight:700;color:var(--burg)}
@@ -569,7 +576,7 @@ h2{font-size:44px;line-height:1.2}
 .center-article .center-directions li:last-child{padding-right:0}
 .center-article .center-directions li+li{border-left:1px solid var(--line)}
 @media(max-width:620px){
-  .center-article .v6-s{padding-block:24px}
+  .center-article .v6-s{padding-block:14px}
   .center-article .center-directions ul{grid-template-columns:1fr}
   .center-article .center-directions li{padding:10px 0}
   .center-article .center-directions li+li{border-left:0;border-top:1px solid var(--line)}
