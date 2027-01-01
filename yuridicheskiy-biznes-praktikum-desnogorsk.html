@@ -19,10 +19,18 @@
   .v6-hero{padding-bottom:var(--praktikum-section-space)}
   .v6-s{padding-block:var(--praktikum-section-space)}
   .v6-foot{margin-top:var(--praktikum-section-space)}
-  .v6-end .v6-end__date{color:var(--yellow)}
+  .v6-end .v6-end__date{color:#fff}
   #who .v6-who__ic{display:grid;place-items:center;background:var(--yellow);border-radius:4px}
   .v6-hero .v6-cta{align-items:center;margin-top:24px}
-  .v6-hero .praktikum-cta__note{flex:1 1 100px;margin:0}
+  .praktikum-cta__note{display:flex;align-items:flex-start;gap:6px;flex:1 1 100px;margin:0}
+  .praktikum-cta__note svg{width:16px;height:16px;margin-top:3px;color:var(--burg)}
+  .praktikum-cta{align-items:center;margin-top:18px}
+  .praktikum-deadline{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
+  .praktikum-deadline .v6-btn svg{width:18px;height:18px;margin:0;color:inherit}
+  @media(max-width:620px){
+    .praktikum-deadline{grid-template-columns:auto minmax(0,1fr);row-gap:12px}
+    .praktikum-deadline .v6-btn{grid-column:2;justify-self:end;width:auto;padding:12px 14px;font-size:14px}
+  }
   .praktikum-subheader{background:var(--yellow)}
   .praktikum-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
     max-width:none;margin:0;padding-block:12px}
@@ -35,6 +43,10 @@
   .praktikum-facts span{font-size:15px;line-height:1.35}
   .praktikum-facts__location span{overflow-wrap:anywhere}
   #experts .v6-exp li::before{height:1px}
+  #experts .lnks a{background:var(--yellow);color:var(--ink)}
+  .v6-end h2{color:var(--mint)}
+  .v6-end .praktikum-vk{background:var(--mint);color:var(--ink)}
+  #experts .lnks a:hover,.v6-end .praktikum-vk:hover{box-shadow:inset 0 0 0 1px var(--ink)}
   @media(max-width:900px){
     .praktikum-facts{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:8px}
     .praktikum-facts>.praktikum-facts__location{grid-column:span 2}
@@ -42,7 +54,8 @@
   }
   @media(max-width:620px){
     body{--praktikum-section-space:24px}
-    .v6-hero .v6-cta .v6-btn{width:auto;padding:12px 14px;font-size:14px}
+    .v6-hero .v6-cta .v6-btn,.praktikum-cta .v6-btn{width:auto;padding:12px 14px;font-size:14px}
+    .praktikum-cta>.praktikum-cta__note{flex-basis:100%;font-size:clamp(12px,3.4vw,14px)}
     .praktikum-facts{padding-block:8px}
     .praktikum-facts>div{border-top:0;border-left:1px solid var(--line);gap:4px;padding:0 6px}
     .praktikum-facts>div:first-child{border-left:0}
@@ -80,14 +93,14 @@
 </svg>
 
 <header class="v6-h"><div class="v6-w v6-h__in">
-<a class="v6-logo" href="index.html"><b>В ОСНОВЕ</b><i aria-hidden="true">/</i><span>Центр профессионального развития</span></a>
+<a class="v6-logo" href="index.html"><svg class="v6-logo__mark" aria-hidden="true" focusable="false" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='#641C34'><path d='M5.9 20.5V10.3C5.9 6.2 8.6 3.5 12 3.5s6.1 2.7 6.1 6.8v10.2z' stroke-width='1.8' stroke-linejoin='round'/><path d='M5.9 17.4c1.9-3.6 10.3-3.6 12.2 0v3.1H5.9z' fill='#641C34' stroke='none'/></svg><b>В ОСНОВЕ</b><i aria-hidden="true">/</i><span>Центр профессионального развития</span></a>
 <nav class="v6-nav" aria-label="Основное меню"><a hidden href="index.html#programme">Программа</a>
 <a hidden href="index.html#price">Стоимость</a>
 <a hidden href="index.html#teacher">Преподаватель</a>
 <a href="meropriyatiya.html">Мероприятия</a>
 <a href="sobytiya.html">События</a>
 <a hidden href="index.html#faq">Вопросы</a></nav>
-<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p v6-btn--sm" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+<a href="tel:+79605823272" class="v6-btn v6-btn--p v6-btn--sm v6-h__phone"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.9-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-8A2 2 0 0 1 5.6 3h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.5 2l-1.3 1.3a14 14 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2-.5l3 .5a2 2 0 0 1 1.9 1.7z"/></svg>+7 (960) 582-32-72</a>
 </div></header>
 <div class="praktikum-subheader">
 <div class="v6-w v6-facts praktikum-facts">
@@ -107,7 +120,7 @@
 <div class="v6-cta">
 <a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
 <a hidden href="#programme" class="v6-btn v6-btn--o">Программа</a>
-<p class="v6-note praktikum-cta__note">Запись до 23 января, количество мест ограничено</p>
+<p class="v6-note praktikum-cta__note"><svg aria-hidden="true"><use href="#i-clock"></use></svg>Запись до 23 января, количество мест ограничено</p>
 </div>
 </div>
 
@@ -132,11 +145,15 @@
 <span class="brush" aria-hidden="true"></span>
 </div>
 <div class="v6-take__grid">
-<div><svg aria-hidden="true"><use href="#i-doc"></use></svg><b>Рабочую тетрадь</b><p>Остаётся у вас. По ней можно проверять свои документы и после встречи.</p></div>
-<div><svg aria-hidden="true"><use href="#i-shield"></use></svg><b>Список своих слабых мест</b><p>Где именно ваше дело уязвимо — в документах и в налогах</p></div>
-<div><svg aria-hidden="true"><use href="#i-chat"></use></svg><b>Ответы на свои вопросы</b><p>Юристы разбирают ситуации участников, а не примеры из учебника</p></div>
-<div><svg aria-hidden="true"><use href="#i-badge"></use></svg><b>План действий</b><p>Что проверить, что исправить и что добавить в своей работе</p></div>
+<div><svg aria-hidden="true"><use href="#i-doc"></use></svg><b>Рабочую тетрадь</b><p>Останется у вас как инструмент для самостоятельной правовой диагностики бизнеса и дальнейшей работы.</p></div>
+<div><svg aria-hidden="true"><use href="#i-shield"></use></svg><b>Понимание своих правовых рисков</b><p>Какие документы и процессы в вашем бизнесе требуют дополнительного внимания.</p></div>
+<div><svg aria-hidden="true"><use href="#i-chat"></use></svg><b>Ответы на актуальные вопросы</b><p>Юристы разбирают ситуации из практики участников, а не отвлечённые примеры из учебников.</p></div>
+<div><svg aria-hidden="true"><use href="#i-badge"></use></svg><b>План действий</b><p>Что проверить, что исправить и что добавить в своей работе. С чего начать и каким задачам уделить внимание в первую очередь.</p></div>
 </div>
+</div>
+<div class="v6-cta praktikum-cta">
+<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+<p class="v6-note praktikum-cta__note"><svg aria-hidden="true"><use href="#i-clock"></use></svg>Запись до 23 января, количество мест ограничено</p>
 </div>
 </div></section>
 
@@ -175,21 +192,23 @@
 <section class="v6-s"><div class="v6-w">
 <div class="v6-split">
 <div class="v6-split__t">
-<h2>Программу собирают <span class="mk">под тех, кто придёт</span></h2>
+<h2>Программа <span class="mk">с учётом запросов участников</span></h2>
 <span class="brush" aria-hidden="true"></span>
-<p>Содержание встречи зависит от анкет участников, поэтому запись закрывается заранее.</p>
+<p>Содержание встречи формируется на основе анкет участников, поэтому регистрация завершается заранее</p>
 </div>
 <div class="v6-split__p">
-<div class="v6-card"><span class="n">1</span><b>Вы записываетесь и пишете, чем занимаетесь</b>
-<p>И какие вопросы хотите разобрать</p></div>
-<div class="v6-card"><span class="n">2</span><b>Юристы читают анкеты до встречи</b>
-<p>И заранее видят, с чем придут участники</p></div>
-<div class="v6-card"><span class="n">3</span><b>В разбор берут ваши случаи</b>
-<p>Из анкет собирают примеры для тетради и для разбора на встрече</p></div>
+<div class="v6-card"><span class="n">1</span><b>Заполняете анкету</b>
+<p>Указываете сферу деятельности, статус, актуальные темы и вопросы к юристам.</p></div>
+<div class="v6-card"><span class="n">2</span><b>Подтверждаете участие</b>
+<p>Организатор связывается с вами и направляет ссылку на оплату. После оплаты участие подтверждается.</p></div>
+<div class="v6-card"><span class="n">3</span><b>Эксперты готовят программу</b>
+<p>На основе анкет подбираются актуальные кейсы для разбора на практикуме и включения в рабочую тетрадь.</p></div>
 </div>
 </div>
-<div class="v6-note-bar"><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>Поэтому записаться можно только до 23 января</b>
-<p>Чтобы юристы успели подготовить материалы под группу</p></div></div>
+<div class="v6-note-bar praktikum-deadline"><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>Поэтому записаться можно только до 23 января</b>
+<p>Чтобы юристы успели подготовить материалы под группу</p></div>
+<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+</div>
 </div></section>
 
 <section hidden class="v6-s" id="programme"><div class="v6-w">
@@ -208,41 +227,40 @@
 <section class="v6-s" id="experts"><div class="v6-w">
 <p class="v6-eyebrow v6-eyebrow--burg">Спикеры</p>
 <h2 style="margin-bottom:10px"><span class="mk">Кто ведёт</span> практикум</h2>
-<p class="v6-lede" style="margin-bottom:34px">Наталья — налоги и проверки. Юлия — товарные знаки, сайты и интернет-торговля.</p>
+<p class="v6-lede" style="margin-bottom:34px;max-width:none">Практикум ведут юристы-практики из Смоленска с многолетним профессиональным опытом. В центре внимания - налоговые риски, требования законодательства и правовые аспекты ведения бизнеса, в том числе в цифровой среде. Программа построена на разборе ситуаций, с которыми сталкиваются предприниматели и самозанятые в своей деятельности.</p>
 <div class="v6-exp">
 <article>
 <div class="v6-exp__top">
 <figure><img src="assets/img/tabachenkova-444.webp" width="444" height="592" loading="lazy" decoding="async" alt="Наталья Табаченкова"></figure>
-<div><h3>Наталья Табаченкова</h3><p class="role">Налоговый юрист · 26 лет</p>
+<div><h3>Наталья Табаченкова</h3><p class="role">Налоговый юрист с 26-летним стажем</p>
 <div class="lnks">
 <a href="https://verita.agency/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"></use></svg>Агентство «Верита»</a>
 <a href="https://vk.ru/verita_urist" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-sparkle"></use></svg>ВКонтакте</a>
 </div></div>
 </div>
 <ul>
-<li>Советник налоговой службы II ранга</li>
-<li>Референт государственной гражданской службы I ранга</li>
-<li>Арбитражный управляющий</li>
-<li>Основатель и управляющий партнёр юридического агентства «Верита»</li>
-<li>Член клуба предпринимателей «Деловар»</li>
-<li>Спикер федерального уровня</li>
+<li>Советник налоговой службы II ранга.</li>
+<li>Референт государственной гражданской службы I ранга.</li>
+<li>Арбитражный управляющий.</li>
+<li>Основатель и управляющий партнёр юридического агентства «Верита».</li>
+<li>Член клуба предпринимателей «Деловар».</li>
+<li>Спикер федерального уровня.</li>
 </ul>
 </article>
 <article>
 <div class="v6-exp__top">
 <figure><img src="assets/img/berestneva-444.webp" width="444" height="592" loading="lazy" decoding="async" alt="Юлия Берестнева"></figure>
-<div><h3>Юлия Берестнева</h3><p class="role">Юрист по товарным знакам и IT · 20 лет</p>
+<div><h3>Юлия Берестнева</h3><p class="role">Практикующий юрист с 20-летним стажем</p>
 <div class="lnks">
 <a href="https://verita.agency/patent" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"></use></svg>Патентное бюро «Верита»</a>
 <a href="https://vk.ru/patent_verita.agency" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-sparkle"></use></svg>ВКонтакте</a>
 </div></div>
 </div>
 <ul>
-<li>Занимается товарными знаками, авторскими правами и IT</li>
-<li>Руководитель патентного бюро «Верита»</li>
-<li>Постоянный спикер Торгово-промышленной палаты Смоленской области</li>
-<li>Постоянный спикер центра «Мой бизнес»</li>
-<li>Работала в правоохранительных органах, в СМИ Санкт-Петербурга, в интернет-торговле и в IT</li>
+<li>Специализируется в сфере интеллектуальной собственности и информационных технологий (IP/IT).</li>
+<li>Руководитель патентного бюро «ВЕРИТА».</li>
+<li>Постоянный спикер Торгово-промышленной палаты Смоленской области и центра «Мой бизнес».</li>
+<li>Опыт работы в правоохранительных органах, деловых и общественных СМИ Санкт-Петербурга, электронной коммерции и IT-компании.</li>
 </ul>
 </article>
 </div>
@@ -326,9 +344,12 @@
 <p>Запись закрывается 23 января — за неделю до встречи, чтобы юристы успели подготовить
 материалы под группу.</p>
 <div class="v6-cta">
-<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--w" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-<a href="https://vk.ru/app6819359_-228632547" class="v6-btn" style="border-color:rgba(255,255,255,.45);color:#fff" target="_blank" rel="noopener">Мероприятие во ВКонтакте</a>
+<a href="https://vk.ru/app6819359_-228632547" class="v6-btn praktikum-vk" target="_blank" rel="noopener">Мероприятие во ВКонтакте</a>
 </div>
+</div>
+<div class="v6-cta praktikum-cta">
+<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+<p class="v6-note praktikum-cta__note"><svg aria-hidden="true"><use href="#i-clock"></use></svg>Запись до 23 января, количество мест ограничено</p>
 </div>
 </div></section>
 
