@@ -18,6 +18,9 @@
   body{--praktikum-section-space:36px}
   .v6-hero{padding-bottom:var(--praktikum-section-space)}
   .v6-hero h1{font-size:clamp(19px,calc((100vw - 44px) * .041),41.4px)}
+  @media(width > 1080px){
+    .v6-hero .v6-sticky{bottom:-24px}
+  }
   .v6-hero .v6-lede{font-size:18px;line-height:1.42;max-width:26em}
   .praktikum-intro__question{margin-bottom:10px}
   .praktikum-intro__question strong{font-weight:800;color:var(--ink)}
@@ -118,7 +121,7 @@
 <div class="v6-w">
 <div class="v6-facts praktikum-facts">
 <div><svg aria-hidden="true"><use href="#i-calendar"></use></svg><div><b>29 января 2027</b><span>11:00-14:00</span></div></div>
-<div class="praktikum-facts__location"><svg aria-hidden="true"><use href="#i-pin"></use></svg><div><b>Десногорск,</b> <span>конференц-зал центральной городской библиотеки</span></div></div>
+<div class="praktikum-facts__location"><svg aria-hidden="true"><use href="#i-pin"></use></svg><div><b>Десногорск,</b> <span>конференц-зал, центральная библиотека</span></div></div>
 <div class="is-price"><svg aria-hidden="true"><use href="#i-receipt"></use></svg><div><b>1 500 ₽</b></div></div>
 <div><svg aria-hidden="true"><use href="#i-users"></use></svg><div><b>Очный формат</b></div></div>
 <div><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>3 часа</b><span>практики</span></div></div>
