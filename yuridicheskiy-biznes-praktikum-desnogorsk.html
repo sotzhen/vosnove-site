@@ -23,17 +23,21 @@
   .v6-hero{padding-bottom:var(--praktikum-section-space)}
   .v6-hero h1{font-size:52.2px}
   .v6-hero .v6-lede{font-size:18px}
-  .v6-hero .v6-lede+.v6-lede{margin-top:10px}
+  .praktikum-intro__question{margin-bottom:10px}
+  .praktikum-intro__question strong{font-weight:800;color:var(--ink)}
+  .praktikum-intro__list{margin-top:8px;padding-inline-start:1.25em}
+  .praktikum-intro__list li+li{margin-top:6px}
+  .praktikum-intro__list li::marker{color:var(--burg)}
   #who h2{font-size:40px}
   @media(max-width:1080px){
     #who h2{font-size:min(32px,6.4vw);white-space:nowrap}
     #who h2 br{display:none}
   }
   @media(max-width:1080px){
-    .v6-hero h1{font-size:41.4px}
+    .v6-hero h1{font-size:clamp(19px,calc((100vw - 44px) * .041),41.4px)}
+    .v6-hero h1 br{display:none}
     .v6-hero .v6-lede{max-width:none}
   }
-  @media(max-width:620px){.v6-hero h1{font-size:32.4px}}
   .v6-s{padding-block:var(--praktikum-section-space)}
   .v6-foot{margin-top:var(--praktikum-section-space)}
   .v6-end .v6-end__date{color:#fff}
@@ -41,9 +45,8 @@
   .v6-hero .v6-cta{align-items:center;margin-top:24px}
   .praktikum-cta__note{display:flex;align-items:flex-start;gap:6px;flex:1 1 100px;margin:0}
   .praktikum-cta__note svg{width:16px;height:16px;margin-top:3px;color:var(--burg)}
-  .praktikum-subheader{background:var(--yellow)}
   .praktikum-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
-    max-width:none;margin:0;padding-block:12px}
+    margin:0;padding:12px 16px;background:var(--yellow)}
   .praktikum-facts>div{align-items:flex-start;gap:8px;padding-inline:16px}
   .praktikum-facts>div:first-child{padding-left:0}
   .praktikum-facts>div:last-child{padding-right:0}
@@ -65,7 +68,7 @@
   @media(max-width:620px){
     body{--praktikum-section-space:24px}
     .v6-hero .v6-cta .v6-btn{width:auto;padding:12px 14px;font-size:14px}
-    .praktikum-facts{padding-block:8px}
+    .praktikum-facts{padding:8px}
     .praktikum-facts>div{border-top:0;border-left:1px solid var(--line);gap:4px;padding:0 6px}
     .praktikum-facts>div:first-child{border-left:0}
     .praktikum-facts svg{width:14px;height:14px;margin-top:1px}
@@ -106,13 +109,13 @@
 <nav class="v6-nav" aria-label="Основное меню"><a hidden href="index.html#programme">Программа</a>
 <a hidden href="index.html#price">Стоимость</a>
 <a hidden href="index.html#teacher">Преподаватель</a>
-<a href="meropriyatiya.html">Мероприятия</a>
+<a href="meropriyatiya.html" aria-current="location">Мероприятия</a>
 <a href="sobytiya.html">События</a>
 <a hidden href="index.html#faq">Вопросы</a></nav>
 <a href="tel:+79605823272" class="v6-btn v6-btn--p v6-btn--sm v6-h__phone"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.9-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-8A2 2 0 0 1 5.6 3h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.5 2l-1.3 1.3a14 14 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2-.5l3 .5a2 2 0 0 1 1.9 1.7z"/></svg>+7 (960) 582-32-72</a>
 </div></header>
-<div class="praktikum-subheader">
-<div class="v6-w v6-facts praktikum-facts">
+<div class="v6-w">
+<div class="v6-facts praktikum-facts">
 <div><svg aria-hidden="true"><use href="#i-calendar"></use></svg><div><b>29 января 2027</b><span>11:00-14:00</span></div></div>
 <div class="praktikum-facts__location"><svg aria-hidden="true"><use href="#i-pin"></use></svg><div><b>Десногорск,</b> <span>конференц-зал центральной городской библиотеки</span></div></div>
 <div class="is-price"><svg aria-hidden="true"><use href="#i-receipt"></use></svg><div><b>1 500 ₽</b></div></div>
@@ -123,9 +126,15 @@
 
 <section class="v6-hero" id="top"><div class="v6-w v6-hero__in">
 <div>
-<h1><span class="mk">Юридический</span><br>бизнес-практикум</h1>
-<p class="v6-lede">Насколько юридически защищён ваш бизнес?</p>
-<p class="v6-lede">На очном практикуме вы сможете вместе с юристами оценить, какие требования закона уже выполняете, а какие правовые и налоговые риски остаются без внимания. Задайте вопросы по своему делу и наметьте план действий: что проверить и с чего начать.</p>
+<h1><span class="mk">Юридический</span> <br>бизнес-практикум <br>в&nbsp;Десногорске</h1>
+<p class="v6-lede praktikum-intro__question"><strong>Насколько юридически защищён ваш бизнес?</strong></p>
+<p class="v6-lede">На очном практикуме вместе с юристами вы сможете:</p>
+<ul class="v6-lede praktikum-intro__list">
+<li>Оценить, какие требования законодательства уже выполняете.</li>
+<li>Определить, какие правовые и налоговые риски остаются без внимания.</li>
+<li>Задать вопросы, связанные с вашей деятельностью.</li>
+<li>Наметить план действий: что проверить и с чего начать.</li>
+</ul>
 
 <div class="v6-cta">
 <a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
