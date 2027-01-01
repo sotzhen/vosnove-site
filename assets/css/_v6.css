@@ -483,13 +483,11 @@ h2{font-size:44px;line-height:1.2}
 .v6-ev__ph{display:block;background:var(--mint-soft)}
 .v6-ev__ph img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.5;
   object-position:50% 30%}
-.v6-ev__ph img.v6-ev__cover{object-position:center}
+.v6-ev.v6-ev--cover{grid-template-columns:minmax(0,1fr)}
+.v6-ev__ph img.v6-ev__cover{height:auto;aspect-ratio:3/1;object-fit:contain}
 #upcoming .v6-ev--cover .v6-ev__cta .v6-btn--p{background:var(--yellow);color:var(--ink)}
 #upcoming .v6-ev--cover .v6-ev__cta .v6-btn--p:hover{border-color:var(--burg)}
 @media(min-width:1081px){
-  .v6-ev.v6-ev--cover{grid-template-columns:repeat(2,minmax(0,1fr))}
-  #upcoming .v6-ev--cover .v6-ev__ph{position:relative;min-height:0}
-  #upcoming .v6-ev--cover img.v6-ev__cover{position:absolute;inset:0;aspect-ratio:auto}
   #upcoming .v6-ev--cover .v6-ev__b{padding:22px 28px}
   #upcoming .v6-ev--cover .v6-ev__date{margin-bottom:10px}
   #upcoming .v6-ev--cover h3{font-size:24px}
