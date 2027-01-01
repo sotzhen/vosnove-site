@@ -182,6 +182,7 @@ h2{font-size:44px;line-height:1.2}
   margin-bottom:16px}
 .v6-card b{display:block;font-size:17px;font-weight:800;letter-spacing:-.015em;margin-bottom:8px}
 .v6-card p{margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+.v6-card p a{color:var(--burg);text-underline-offset:.18em}
 
 .v6-note-bar{display:flex;gap:16px;align-items:flex-start;margin-top:22px;padding:22px 26px;
   background:#fff;border:1px solid var(--line);border-radius:var(--r)}
@@ -609,7 +610,7 @@ h2{font-size:44px;line-height:1.2}
 .site-trail a:hover,.site-trail a:focus-visible,.site-trail [aria-current]{color:var(--burg)}
 .site-trail [aria-current]{font-weight:700}
 .site-trail.v6-w{padding-block:20px}
-.site-trail+.beauty-report,.site-trail+.beauty-report h1{margin-top:0}
+.site-trail+.terms-content,.site-trail+.terms-content h1{margin-top:0}
 .v6-hero--events:has(.site-trail),.center-article .center-intro:has(.site-trail){padding-top:20px}
 .v6-hero .site-trail{margin-bottom:20px}
 .center-article .center-intro .site-trail{margin-bottom:22px}
@@ -617,17 +618,18 @@ h2{font-size:44px;line-height:1.2}
 .v6-hero h1,.terms-content h1,.center-article h2:not(.v6-lede){font-size:var(--page-title-size)}
 .v6-hero--slim.v6-hero--events h1{font-size:min(var(--page-title-size),clamp(17px,calc((100vw - 44px) * .055),54px))}
 
+.center-article .center-directions>div,.center-article .center-directions>ul{position:relative;z-index:1}
 .center-article .center-development{position:relative;isolation:isolate}
 .center-article #founder{position:relative}
 .center-snow{position:absolute;height:auto;pointer-events:none;user-select:none}
 .center-snow--intro{z-index:0;top:0;right:4%;width:clamp(174px,18vw,246px);opacity:.72;
   transform:translateY(-34%) rotate(8deg)}
-.center-snow--development{z-index:-1;bottom:-144px;left:-22px;width:clamp(250px,31vw,392px);opacity:.54;
+.center-snow--development{z-index:-1;top:-84px;left:-22px;width:clamp(250px,31vw,392px);opacity:.54;
   transform:rotate(-12deg)}
 
 @media(max-width:620px){
   .center-snow--intro{right:3%;width:146px}
-  .center-snow--development{bottom:-104px;margin-left:14px;width:clamp(234px,56vw,284px)}
+  .center-snow--development{top:-68px;margin-left:14px;width:clamp(234px,56vw,284px)}
 }
 
 
