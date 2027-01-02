@@ -550,6 +550,9 @@ h2{font-size:44px;line-height:1.2}
 .center-article .center-directions-section>.v6-w{padding-inline:0}
 .center-article .center-directions{display:block;padding:24px var(--center-inset);background:none;
   border-image:linear-gradient(var(--mint-soft),var(--mint-soft)) fill 0 // 0 100vmax}
+@media(width > 620px){
+  .center-article .center-directions{background:var(--mint-soft);border-image:none}
+}
 .center-article .v6-s{padding-block:var(--center-section-space)}
 .center-article .center-founder .center-portrait{margin-inline:0}
 @media(max-width:1080px){
