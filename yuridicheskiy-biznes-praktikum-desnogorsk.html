@@ -61,14 +61,17 @@
   .praktikum-join__facts svg{width:1em;height:1em;flex:none;color:var(--burg)}
   .praktikum-join__detail{display:block;margin-top:6px;color:var(--ink-2);font-size:clamp(12px,2.7vw,15px);line-height:1.45;overflow-wrap:anywhere}
   .praktikum-join__facts li:first-child .praktikum-join__detail{white-space:nowrap}
-  @media(max-width:620px){
-    .praktikum-join__facts{grid-template-columns:max-content minmax(0,1fr) max-content}
-    .praktikum-join__facts li{padding-inline:clamp(5px,1.5vw,10px)}
-    .praktikum-join__facts strong{gap:3px}
-  }
-  @media(max-width:370px){.praktikum-join{padding-inline:14px}}
   .praktikum-join .v6-btn{display:flex;width:100%;justify-content:center;text-align:center;margin-bottom:14px}
   .praktikum-join__vk{color:var(--burg);text-decoration:underline;text-underline-offset:.2em}
+  @media(max-width:620px){
+    .praktikum-join h2{font-size:clamp(25px,6.6vw,34px)}
+    .praktikum-join__facts{grid-template-columns:1fr;gap:14px;margin-bottom:16px}
+    .praktikum-join__facts li{padding:0}
+    .praktikum-join__facts li+li{border-left:0;border-top:1px solid var(--line);padding-top:14px}
+    .praktikum-join__facts strong{gap:10px;font-size:16px}
+    .praktikum-join__detail{padding-left:26px;font-size:14px}
+    .praktikum-join__price,.praktikum-join .v6-btn{display:none}
+  }
   .praktikum-deadline{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px}
   .praktikum-deadline b{font-size:clamp(20px,3vw,27px);line-height:1.2}
   .praktikum-deadline .v6-btn{grid-column:1 / -1;justify-content:center;text-align:center}
@@ -404,7 +407,7 @@
 <ul class="praktikum-join__facts" aria-label="Дата, место и стоимость">
 <li><strong><svg aria-hidden="true"><use href="#i-calendar"></use></svg><time datetime="2027-01-29">29 января 2027</time></strong><span class="praktikum-join__detail"><time datetime="11:00">11:00</time>-<time datetime="14:00">14:00</time></span></li>
 <li><strong><svg aria-hidden="true"><use href="#i-pin"></use></svg>Десногорск</strong><span class="praktikum-join__detail">Центральная городская библиотека, конференц-зал</span></li>
-<li><strong><svg aria-hidden="true"><use href="#i-receipt"></use></svg>1 500 ₽</strong></li>
+<li class="praktikum-join__price"><strong><svg aria-hidden="true"><use href="#i-receipt"></use></svg>1 500 ₽</strong></li>
 </ul>
 <p>Регистрация до 23 января. Количество мест ограничено.</p>
 <a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
