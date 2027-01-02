@@ -8,6 +8,7 @@
 | Файл | Страница |
 |---|---|
 | `index.html` | главная |
+| `obuchenie.html` | обучение в центре |
 | `meropriyatiya.html` | мероприятия центра |
 | `yuridicheskiy-biznes-praktikum-desnogorsk.html` | юридический бизнес-практикум в Десногорске, 29 января 2027 |
 | `usloviya-uchastiya.html` | условия участия, оплаты и возврата денежных средств |
