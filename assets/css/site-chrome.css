@@ -76,6 +76,7 @@
 @media(max-width:620px){
   .v6-h .v6-h__in{height:60px;gap:8px;padding-inline:14px}
   .v6-h .v6-logo{gap:5px}
+  .center-about .v6-nav a{font-size:max(11px,calc(var(--logo-size) * .975 - 6px))}
   .v6-h .v6-h__phone{width:auto;margin-left:0;gap:5px;padding:10px;font-size:12px}
   .v6-h .v6-h__phone svg{display:block;width:14px;height:14px}
   .v6-foot{margin-top:24px}
@@ -97,7 +98,7 @@
 .v6-h .v6-nav{position:relative}
 .menu-sparkles{display:none;pointer-events:none}
 @media(prefers-reduced-motion:no-preference){
-  .menu-sparkles{display:block;position:absolute;inset:0;color:#7a747e}
+  body:not(.center-about) .menu-sparkles{display:block;position:absolute;inset:0;color:#7a747e}
   .menu-sparkles span{position:absolute;opacity:0;font:10px/1 system-ui,sans-serif;
     animation:menu-sparkle 4s ease-in-out 2}
   .menu-sparkles span:nth-child(1){left:0;top:-9px;animation-delay:.2s}
