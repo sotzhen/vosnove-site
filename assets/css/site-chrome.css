@@ -76,7 +76,7 @@
 @media(max-width:620px){
   .v6-h .v6-h__in{height:60px;gap:8px;padding-inline:14px}
   .v6-h .v6-logo{gap:5px}
-  .center-about .v6-nav a{font-size:max(11px,calc(var(--logo-size) * .975 - 6px))}
+  .center-about .v6-nav a{font-size:15px}
   .v6-h .v6-h__phone{width:auto;margin-left:0;gap:5px;padding:10px;font-size:12px}
   .v6-h .v6-h__phone svg{display:block;width:14px;height:14px}
   .v6-foot{margin-top:24px}
@@ -93,6 +93,8 @@
   .v6-h{--logo-size:clamp(14px,calc(14px + (100vw - 320px) * .05),16px)}
   .v6-h .v6-h__in{gap:5px;padding-inline:6px}
   .v6-h .v6-nav{gap:7px}
+  .center-about .v6-h__in{gap:3px;padding-inline:5px}
+  .center-about .v6-h .v6-nav{gap:3px}
 }
 
 .v6-h .v6-nav{position:relative}
