@@ -43,12 +43,32 @@
   }
   .v6-s{padding-block:var(--praktikum-section-space)}
   .v6-foot{margin-top:var(--praktikum-section-space)}
-  .v6-end .v6-end__date{color:#fff}
   #who .v6-who__ic{display:grid;place-items:center;background:var(--yellow);border-radius:4px}
   .v6-hero .v6-cta{align-items:center;margin-top:24px}
   .praktikum-cta__note{display:flex;align-items:flex-start;gap:6px;flex:1 1 100px;margin:0}
   .praktikum-cta__note svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--burg)}
-  .praktikum-final-cta{align-items:center;margin-top:18px}
+  #join-workshop{scroll-margin-top:74px}
+  .praktikum-join{padding:clamp(20px,3vw,30px);border-radius:var(--r-lg);background:var(--mint-soft)}
+  .praktikum-join h2{font-size:var(--page-title-size)}
+  .praktikum-join .brush{margin:12px 0 16px}
+  .praktikum-join p{margin:0 0 14px;color:var(--ink-2)}
+  .praktikum-join__facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 22px;padding:0}
+  .praktikum-join__facts li{list-style:none;padding-inline:16px;min-width:0}
+  .praktikum-join__facts li:first-child{padding-left:0}
+  .praktikum-join__facts li:last-child{padding-right:0}
+  .praktikum-join__facts li+li{border-left:1px solid var(--line)}
+  .praktikum-join__facts strong{display:flex;align-items:center;gap:6px;font-size:clamp(11px,3vw,17px);white-space:nowrap}
+  .praktikum-join__facts svg{width:1em;height:1em;flex:none;color:var(--burg)}
+  .praktikum-join__detail{display:block;margin-top:6px;color:var(--ink-2);font-size:clamp(12px,2.7vw,15px);line-height:1.45;overflow-wrap:anywhere}
+  .praktikum-join__facts li:first-child .praktikum-join__detail{white-space:nowrap}
+  @media(max-width:620px){
+    .praktikum-join__facts{grid-template-columns:max-content minmax(0,1fr) max-content}
+    .praktikum-join__facts li{padding-inline:clamp(5px,1.5vw,10px)}
+    .praktikum-join__facts strong{gap:3px}
+  }
+  @media(max-width:370px){.praktikum-join{padding-inline:14px}}
+  .praktikum-join .v6-btn{display:flex;width:100%;justify-content:center;text-align:center;margin-bottom:14px}
+  .praktikum-join__vk{color:var(--burg);text-decoration:underline;text-underline-offset:.2em}
   .praktikum-deadline{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px}
   .praktikum-deadline b{font-size:clamp(20px,3vw,27px);line-height:1.2}
   .praktikum-deadline .v6-btn{grid-column:1 / -1;justify-content:center;text-align:center}
@@ -66,9 +86,7 @@
   .praktikum-facts__location span{overflow-wrap:anywhere}
   #experts .v6-exp li::before{height:1px}
   #experts .lnks a{background:var(--yellow);color:var(--ink)}
-  .v6-end h2{color:var(--mint)}
-  .v6-end .praktikum-vk{background:var(--mint);color:var(--ink)}
-  #experts .lnks a:hover,.v6-end .praktikum-vk:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+  #experts .lnks a:hover{box-shadow:inset 0 0 0 1px var(--ink)}
   @media(max-width:900px){
     .praktikum-facts{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:8px}
     .praktikum-facts>.praktikum-facts__location{grid-column:span 2}
@@ -379,20 +397,18 @@
 </div>
 </div></section>
 
-<section class="v6-s"><div class="v6-w">
-<div class="v6-end">
-<p class="v6-eyebrow v6-end__date">29 января 2027 / 11:00-14:00</p>
-<p class="v6-end__place">Десногорск, Центральная городская библиотека, конференц-зал</p>
-<h2>Три часа и два юриста</h2>
-<p>Запись закрывается 23 января — за неделю до встречи, чтобы юристы успели подготовить
-материалы под группу.</p>
-<div class="v6-cta">
-<a href="https://vk.ru/app6819359_-228632547" class="v6-btn praktikum-vk" target="_blank" rel="noopener">Мероприятие ВКонтакте</a>
-</div>
-</div>
-<div class="v6-cta praktikum-final-cta praktikum-desktop-cta">
+<section class="v6-s" id="join-workshop" aria-labelledby="join-workshop-title"><div class="v6-w">
+<div class="praktikum-join">
+<h2 id="join-workshop-title">Присоединяйтесь к практикуму</h2>
+<span class="brush" aria-hidden="true"></span>
+<ul class="praktikum-join__facts" aria-label="Дата, место и стоимость">
+<li><strong><svg aria-hidden="true"><use href="#i-calendar"></use></svg><time datetime="2027-01-29">29 января 2027</time></strong><span class="praktikum-join__detail"><time datetime="11:00">11:00</time>-<time datetime="14:00">14:00</time></span></li>
+<li><strong><svg aria-hidden="true"><use href="#i-pin"></use></svg>Десногорск</strong><span class="praktikum-join__detail">Центральная городская библиотека, конференц-зал</span></li>
+<li><strong><svg aria-hidden="true"><use href="#i-receipt"></use></svg>1 500 ₽</strong></li>
+</ul>
+<p>Регистрация до 23 января. Количество мест ограничено.</p>
 <a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-<p class="v6-note praktikum-cta__note"><svg aria-hidden="true"><use href="#i-clock"></use></svg>Запись до 23 января, количество мест ограничено</p>
+<a href="https://vk.ru/app6819359_-228632547" class="praktikum-join__vk" target="_blank" rel="noopener">Мероприятие ВКонтакте</a>
 </div>
 </div></section>
 
