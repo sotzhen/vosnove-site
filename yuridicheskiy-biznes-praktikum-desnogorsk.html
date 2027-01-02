@@ -49,10 +49,10 @@
   .praktikum-cta__note{display:flex;align-items:flex-start;gap:6px;flex:1 1 100px;margin:0}
   .praktikum-cta__note svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--burg)}
   .praktikum-final-cta{align-items:center;margin-top:18px}
-  @media(width > 620px){
-    .praktikum-deadline{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
-    .praktikum-deadline .v6-btn svg{width:18px;height:18px;margin:0;color:inherit}
-  }
+  .praktikum-deadline{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px}
+  .praktikum-deadline b{font-size:clamp(20px,3vw,27px);line-height:1.2}
+  .praktikum-deadline .v6-btn{grid-column:1 / -1;justify-content:center;text-align:center}
+  .praktikum-deadline .v6-btn svg{width:18px;height:18px;margin:0;color:inherit}
   .praktikum-facts-band{background:var(--yellow)}
   .praktikum-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
     margin:0;padding:12px 16px}
@@ -217,39 +217,55 @@
 </div>
 </div></section>
 
-<section class="v6-s"><div class="v6-w">
-<div class="v6-split">
-<div class="v6-split__t">
-<h2>Программа <span class="mk">с учётом запросов участников</span></h2>
-<span class="brush" aria-hidden="true"></span>
-<p>Содержание встречи формируется на основе анкет участников, поэтому регистрация завершается заранее</p>
-</div>
-<div class="v6-split__p">
-<div class="v6-card"><span class="n">1</span><b>Заполняете анкету</b>
-<p>Указываете сферу деятельности, статус, актуальные темы и вопросы к юристам. Знакомитесь с <a href="usloviya-uchastiya.html">условиями участия, оплаты и возврата</a>.</p></div>
-<div class="v6-card"><span class="n">2</span><b>Подтверждаете участие</b>
-<p>Организатор связывается с вами и направляет ссылку на оплату. После оплаты участие подтверждается.</p></div>
-<div class="v6-card"><span class="n">3</span><b>Эксперты готовят программу</b>
-<p>На основе анкет подбираются актуальные кейсы для разбора на практикуме и включения в рабочую тетрадь.</p></div>
-</div>
-</div>
-<div class="v6-note-bar praktikum-deadline"><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>Поэтому записаться можно только до 23 января</b>
-<p>Чтобы юристы успели подготовить материалы под группу</p></div>
-<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p praktikum-desktop-cta" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+<section class="v6-s" id="programme" style="scroll-margin-top:74px" aria-labelledby="programme-title"><div class="v6-w">
+<h2 id="programme-title">Программа практикума</h2>
+<p class="v6-lede" style="max-width:none;margin:12px 0 24px">Правовые вопросы на разных этапах бизнеса: от открытия своего дела до развития действующего.</p>
+<div class="v6-qa">
+<details class="v6-qa__i">
+<summary><span>Легализация бизнеса</span><i aria-hidden="true"></i></summary>
+<div class="v6-qa__a"><p>Планируете открыть своё дело, расширить деятельность или изменить формат работы? Разберём, какие юридические требования важно учитывать на каждом из этих этапов.</p></div>
+</details>
+<details class="v6-qa__i">
+<summary><span>Налоги, платежи и изменения 2027 года</span><i aria-hidden="true"></i></summary>
+<div class="v6-qa__a"><p>Принимаете оплату переводами на карту? Хотите разобраться в порядке учёта доходов, выдачи чеков и понять, какие налоговые изменения касаются вашей деятельности?</p></div>
+</details>
+<details class="v6-qa__i">
+<summary><span>Персональные данные и требования Роскомнадзора</span><i aria-hidden="true"></i></summary>
+<div class="v6-qa__a"><p>Храните контакты клиентов, используете мессенджеры, сайты или сервисы онлайн-записи? Обсудим, какие обязанности возникают при работе с персональными данными.</p></div>
+</details>
+<details class="v6-qa__i">
+<summary><span>Рекламное законодательство</span><i aria-hidden="true"></i></summary>
+<div class="v6-qa__a"><p>Продвигаете бизнес в социальных сетях, проводите акции или сотрудничаете с партнёрами? Разберём, какие публикации считаются рекламой и когда необходима маркировка.</p></div>
+</details>
+<details class="v6-qa__i">
+<summary><span>Правовые отношения с клиентами</span><i aria-hidden="true"></i></summary>
+<div class="v6-qa__a"><p>Принимаете предоплату, оформляете договоры или работаете на устных договорённостях? Обсудим, что важно предусмотреть при оплате, отмене заказов, возвратах и претензиях клиентов.</p></div>
+</details>
 </div>
 </div></section>
 
-<section hidden class="v6-s" id="programme"><div class="v6-w">
-<p class="v6-eyebrow v6-eyebrow--burg">В программе</p>
-<h2 style="margin-bottom:34px"><span class="mk">Шесть блоков</span> за три часа</h2>
-<ol class="v6-prog" style="margin:0;padding:0">
-<li><span class="n">01</span><h3>Персональные данные <em>Роскомнадзор</em></h3><p>Какие данные клиентов вы собираете, что с ними можно делать и какие документы для этого нужны.</p></li>
-<li><span class="n">02</span><h3>Правовые требования к рекламе</h3><p>Что можно и чего нельзя писать о своих услугах — и за что отвечает тот, кто размещает рекламу.</p></li>
-<li><span class="n">03</span><h3>Договоры, оферты, предоплаты и возвраты</h3><p>Как должен быть устроен договор с клиентом и что в нём чаще всего забывают прописать.</p></li>
-<li><span class="n">04</span><h3>Налогообложение и расчёты с клиентами</h3><p>Какой налоговый режим вам подходит, как принимать оплату и как это связано с договором.</p></li>
-<li><span class="n">05</span><h3>Актуальные изменения законодательства</h3><p>Что изменилось в законах за последнее время и как это касается малого бизнеса.</p></li>
-<li><span class="n">06</span><h3>Разбор практических ситуаций <em>Ваши вопросы</em></h3><p>Юристы отвечают на вопросы участников — в том числе на те, что вы оставили при записи.</p></li>
-</ol>
+<section class="v6-s"><div class="v6-w">
+<div class="v6-split">
+<div class="v6-split__t">
+<h2>В основе программы - <span class="mk">ваши вопросы</span></h2>
+<span class="brush" aria-hidden="true"></span>
+<p>Юристы заранее изучают анкеты участников и подбирают примеры для рабочей тетради и разбора на встрече.</p>
+</div>
+<div class="v6-split__p">
+<h3 style="grid-column:1 / -1;font-size:20px">Как принять участие</h3>
+<div class="v6-card"><span class="n">1</span><b>Заполняете анкету</b>
+<p>Рассказываете о своей деятельности, выбираете актуальные темы и формулируете вопросы к юристам.</p></div>
+<div class="v6-card"><span class="n">2</span><b>Получаете ссылку на оплату</b>
+<p>После заполнения анкеты с вами связывается организатор.</p></div>
+<div class="v6-card"><span class="n">3</span><b>Оплачиваете билет</b>
+<p>После оплаты ваше участие подтверждено.</p></div>
+<a href="usloviya-uchastiya.html" style="grid-column:1 / -1;color:var(--burg)">Условия участия, оплаты и возврата</a>
+</div>
+</div>
+<div class="v6-note-bar praktikum-deadline"><svg aria-hidden="true"><use href="#i-clock"></use></svg><div><b>Запись до 23 января</b>
+<p>Чтобы юристы успели подготовить материалы с учётом запросов участников.</p></div>
+<a href="https://dvizh.app/e/KxMHjvVC" class="v6-btn v6-btn--p" target="_blank" rel="noopener">Подать заявку <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+</div>
 </div></section>
 
 <section class="v6-s" id="experts"><div class="v6-w">
